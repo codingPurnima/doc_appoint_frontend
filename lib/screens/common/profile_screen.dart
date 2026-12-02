@@ -241,7 +241,7 @@ Future<void> _confirmDeleteAccount(BuildContext context) async {
                             SizedBox(width: 10),
                             Expanded(
                               child: Text(
-                                'Doctor application submitted. Your details are awaiting verification.',
+                                'Doctor application submitted for verification. Re-login after 24 hours for account activation',
                                 style: TextStyle(
                                   color: AppColors.availableText,
                                   fontSize: 13,
